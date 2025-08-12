@@ -24,7 +24,7 @@ First, clone this repository to your local machine using the following command:
 Choose any of the '.c' files you want to test and compile it using GCC or VSCode C Extension or Dev-C. For example, to compile 'H.c', use:
 > gcc H.c -o H
 >
-This command compiles the 'H.c' file and creates an executable file named 'H'. Yu can replace 'H.c' with any other source file in the repository.
+This command compiles the 'H.c' file and creates an executable file named 'H'. You can replace 'H.c' with any other source file in the repository.
 
 # 3. Run the Executable
 After compilation, run the executable from your terminal:
